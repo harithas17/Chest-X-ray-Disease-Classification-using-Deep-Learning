@@ -36,7 +36,7 @@ Future Improvements
 
 ⸻
 
-## Results
+## Outputs
 <img width="586" height="532" alt="Screenshot 2026-07-09 at 1 17 23 am" src="https://github.com/user-attachments/assets/30fcaa88-1b1e-46c6-b6a6-8d583a5560f0" />
 <img width="586" height="532" alt="Screenshot 2026-07-09 at 1 17 34 am" src="https://github.com/user-attachments/assets/9c428aed-dcab-4f07-94c3-5cd4bd6b10e2" />
 <img width="586" height="532" alt="Screenshot 2026-07-09 at 1 17 43 am" src="https://github.com/user-attachments/assets/25a1d6bd-75da-4aca-8bbe-a2773bddd4f8" />
